@@ -21,7 +21,7 @@ public sealed class Plugin : BasePlugin
 
     /// <summary>Exiled's Toolkit: the Colors window, live settings and safe reads of the game.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
-    private const string ToolkitVersion = ">=0.54.0";
+    private const string ToolkitVersion = ">=0.55.0";
 
     public override void Load()
     {
@@ -100,23 +100,23 @@ public sealed class Plugin : BasePlugin
         var listTags = new[] { "ModManager.Control=ItemCounts", $"ModManager.MaxKinds={MaterialList.MostKinds}", $"ModManager.MaxCount={MaterialList.MostOfOne}" };
 
         var power = Config.Bind(section, "PowerCost", defaults.PowerUse, new ConfigDescription(
-            $"Power the {name} draws while it is on. The LED Light draws 2.\n" +
+            $"Power use of the {name} while turned on. The LED Light uses 2.\n" +
             $"{chinese}开启时的耗电量。LED照明灯耗电 2。",
             new AcceptableValueRange<int>(1, 50)));
         var materials = Config.Bind(section, PieceChoices.MaterialsKey, defaults.Materials, new ConfigDescription(
-            $"What crafting a {name} Package takes, written as item id:count pairs split by commas. Up to {MaterialList.MostKinds} different items, up to {MaterialList.MostOfOne} of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.\n" +
+            $"The materials to craft the {name} Package, written as item id:count pairs split by commas. Up to {MaterialList.MostKinds} different items, up to {MaterialList.MostOfOne} of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.\n" +
             $"制作{chinese}包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 {MaterialList.MostKinds} 种物品，每种最多 {MaterialList.MostOfOne} 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
             null, listTags.Append($"ModManager.Makes={kind.Ids.Item}").ToArray<object>()));
         var returns = Config.Bind(section, PieceChoices.ReturnsKey, defaults.Returns, new ConfigDescription(
-            $"What a {name} gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). {MaterialList.NoItems} gives nothing back. A list gives back exactly what it names, and it can name any items. Up to {MaterialList.MostKinds} different items, up to {MaterialList.MostOfOne} of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.\n" +
+            $"What you get back when you take down the {name}, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). {MaterialList.NoItems} gives nothing back. A list gives back exactly what it names, and it can name any items. Up to {MaterialList.MostKinds} different items, up to {MaterialList.MostOfOne} of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.\n" +
             $"拆除{chinese}时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 {MaterialList.NoItems} 什么都不返还。写清单就照清单返还，可以是任何物品。最多 {MaterialList.MostKinds} 种物品，每种最多 {MaterialList.MostOfOne} 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
             null, listTags.Concat(new[] { "ModManager.AutoWhenBlank", $"ModManager.ReturnsOf={PieceChoices.MaterialsKey}" }).ToArray<object>()));
         var level = Config.Bind(section, "CraftLevel", defaults.CraftLevel, new ConfigDescription(
-            $"The Production level you need to craft the {name}. Its recipe shows at the workbench once you reach it.\n" +
+            $"The Production level you need to craft the {name}. The recipe shows at the workbench once you reach it.\n" +
             $"制作{chinese}需要的生产等级。达到后配方就会出现在工作台。",
             new AcceptableValueRange<int>(PieceRows.LowestCraftLevel, PieceRows.TopCraftLevel)));
         var price = Config.Bind(section, "ShopPrice", defaults.ShopPrice, new ConfigDescription(
-            $"What the furniture shops ask for a {name} before the disaster. The Sofa costs 20 there.\n" +
+            $"What the furniture shops ask for the {name} before the disaster. The Sofa costs 20 there.\n" +
             $"灾难前家具店卖{chinese}的价格。沙发在那里卖 20。",
             new AcceptableValueRange<int>(0, 9999)));
         var stock = Config.Bind(section, "ShopStock", defaults.ShopStock, new ConfigDescription(

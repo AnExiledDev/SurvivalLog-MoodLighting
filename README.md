@@ -22,7 +22,7 @@ Adds 30 decorative lights to Survival Log: string lights, LED lights, neon signs
 - **LED Strip**: a straight LED bar with colors that move along it.
 - **Infinity Mirror**: a framed mirror with rings of light that seem to go on forever.
 - **Hex Light Panels**: six-sided panels that glow, set together like a honeycomb.
-- **Halo Rings**: three rings of light in different sizes.
+- **Halo Rings**: two rings of light, one big and one small.
 - **Rope Light Wave**: a bendy light tube pinned to the wall in a wave.
 - **Corner Light Bar**: a tall thin light bar on a stand. Good for a corner.
 
@@ -97,7 +97,9 @@ Each light keeps its colors in your save. They stay with it when you pack it up 
 
 String lights, LED lights and signs go on a wall spot. The Firefly Jars and Moon Lamp go on a small spot. The Corner Light Bar, Birch Twig Tree, Floor Lava Lamp and Paper Floor Lamp go on a medium floor spot.
 
-With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer you don't need spots. Wall lights go anywhere on a wall and lamps go anywhere on the floor. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern. With Floor Plan 0.9.0 or newer, the Firefly Jars and Moon Lamp can also stand on tables and shelves.
+With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer you don't need spots. Wall lights go anywhere on a wall and lamps go anywhere on the floor. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern.
+
+With [Multiplayer](https://www.nexusmods.com/survivallog/mods/173), a light the host puts up or recolors while you play together shows as an LED Light for friends until they join again. Nothing is lost in the host's save.
 
 ## Getting them
 
@@ -167,11 +169,15 @@ A package from this mod in a bag or in storage would be lost without the mod, so
 
 Then delete `MoodLighting.dll` from the `BepInEx\plugins` folder. To remove its settings too, also delete `com.dev.survivallog.moodlighting.cfg` from `BepInEx\config`.
 
+## Languages
+
+The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The lights' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+
 ## Requirements
 
 - Survival Log 1.3.26018.
 - BepInEx for Survival Log.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.54.0 or newer. Mood Lighting does not load without it. It has the color picker.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.55.0 or newer. Mood Lighting does not load without it. It has the color picker.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does. Materials show as item cards, so you pick items from a list and don't need item ids.
 - Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. With it, you can put the lights anywhere, and hang the Star Lantern from the ceiling.
 

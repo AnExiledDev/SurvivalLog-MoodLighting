@@ -19,7 +19,7 @@ Every light has its own section with these six settings. The section names and d
 | Setting | What it does |
 | --- | --- |
 | `PowerCost` | Power the light draws while it is on. The LED Light draws 2. Any value from `1` to `50`. |
-| `Materials` | What crafting its package takes, written as item id:count pairs split by commas. Up to 7 different items and up to 99 of each. A list the game cannot use (one it cannot read, an item that does not exist, a dye, or the same materials as another recipe) falls back to the default, with a line in `BepInEx\LogOutput.log` saying why. |
+| `Materials` | What crafting its package takes, written as item id:count pairs split by commas. Up to 7 different items and up to 99 of each. A list the game cannot use (one it cannot read, an item that does not exist, or the same materials as another recipe) falls back to the default, with a line in `BepInEx\LogOutput.log` saying why. |
 | `Returns` | What the light gives back when you take it down, written like `Materials`. Blank by default, which gives back the share of its materials set by `ReturnPercent`. `none` gives nothing back. A list gives back exactly what it names, and it can name any item in the game. Up to 7 different items and up to 99 of each. A list the game cannot use gives back the `ReturnPercent` share instead, with a line in `BepInEx\LogOutput.log` saying why. |
 | `CraftLevel` | The Production level you need to craft it. Its recipe shows at the workbench once you reach it. Any value from `2` to `5`. |
 | `ShopPrice` | What the furniture shops ask for it before the disaster. The Sofa costs 20 there. Any value from `0` to `9999`. |

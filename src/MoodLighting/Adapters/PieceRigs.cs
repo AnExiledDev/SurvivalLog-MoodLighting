@@ -96,9 +96,16 @@ internal static class PieceRigs
     /// <summary>The game sends this to every model, so ours are picked out by the id.</summary>
     private static void AfterPower(AgentModel __instance, long __0, bool __1)
     {
-        if (__instance.logicInstanceId != __0) return;
+        try
+        {
+            if (__instance.logicInstanceId != __0) return;
 
-        RigOf(__instance)?.SetPower(__1);
+            RigOf(__instance)?.SetPower(__1);
+        }
+        catch (Exception ex)
+        {
+            Fail(ex);
+        }
     }
 
     // The game may use the model again for another piece, so it goes back to dark.
