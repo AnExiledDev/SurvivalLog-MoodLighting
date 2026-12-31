@@ -22,7 +22,7 @@ Mood Lighting adds 30 decorative lights to Survival Log. You choose the colors, 
 [/list]
 
 [size=5]Where they go[/size]
-String lights, LED lights and signs go on a wall. The Corner Light Bar, Birch Twig Tree, Floor Lava Lamp and Paper Floor Lamp go on the floor. With Floor Plan, the Firefly Jars and the Moon Lamp can stand on furniture. The Star Lantern is made for the ceiling and hangs there only with Floor Plan. Without Floor Plan, use the Star Wall Lantern.
+String lights, LED lights and signs go on a wall. The Corner Light Bar, Birch Twig Tree, Floor Lava Lamp and Paper Floor Lamp go on the floor. With Floor Plan 0.9.0 or newer, the Firefly Jars and the Moon Lamp can stand on furniture. The Star Lantern is made for the ceiling and hangs there only with Floor Plan. Without Floor Plan, use the Star Wall Lantern.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -34,7 +34,7 @@ String lights, LED lights and signs go on a wall. The Corner Light Bar, Birch Tw
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.55.0 or newer. Mood Lighting does not load without it. It has the color picker.[/*]
 [*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor/releases/latest]Home Decor[/url] 0.5.1 or newer. Mood Lighting does not load without it. You put the lights up from its Decorate screen.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does. What a light costs shows as item cards, so you pick items from a list and don't need item ids.[/*]
-[*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.9.0 or newer. With it, you can put the lights anywhere and hang the Star Lantern from the ceiling.[/*]
+[*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.5 or newer. With it, you can put the lights anywhere and hang the Star Lantern from the ceiling.[/*]
 [/list]
 
 [size=5]Installation[/size]
@@ -77,7 +77,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-MoodLight
 [/list]
 
 [size=5]放在哪里[/size]
-灯串、LED 灯和灯牌挂在墙上。落地灯条、白桦树灯、落地熔岩灯和落地纸灯放在地上。装有户型规划时，萤火虫罐和月球灯可以摆在家具上。星星吊灯要装户型规划才能挂到天花板上，没有装时请用星星壁灯。
+灯串、LED 灯和灯牌挂在墙上。落地灯条、白桦树灯、落地熔岩灯和落地纸灯放在地上。装有户型规划 0.9.0 或更新版本时，萤火虫罐和月球灯可以摆在家具上。星星吊灯要装户型规划才能挂到天花板上，没有装时请用星星壁灯。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 
@@ -88,7 +88,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-MoodLight
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.55.0 或更新版本。没有它本模组不会加载。选颜色的窗口由它提供。[/*]
 [*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor/releases/latest]家居装饰（Home Decor）[/url] 0.5.1 或更新版本。没有它本模组不会加载。灯饰在它的装饰界面里摆放。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明。花费显示为物品卡片，从列表里挑物品即可，不用查物品编号。[/*]
-[*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.9.0 或更新版本。装了它，灯可以放在任意位置，星星吊灯也能挂到天花板上。[/*]
+[*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.5 或更新版本。装了它，灯可以放在任意位置，星星吊灯也能挂到天花板上。[/*]
 [/list]
 
 [size=5]安装[/size]

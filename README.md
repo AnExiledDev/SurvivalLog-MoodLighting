@@ -101,7 +101,7 @@ Each light keeps its colors in your save. They stay with it when you pack it up 
 
 They cost only scraps, and nothing has to be crafted first. To take a light back, click it while the screen is open. You get all of its materials back.
 
-With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.9.0 or newer, wall lights go anywhere on a wall and lamps go anywhere on the floor. The Firefly Jars and Moon Lamp can stand on furniture. Without Floor Plan, lights go on the furniture spots of your home. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern.
+With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer, wall lights go anywhere on a wall and lamps go anywhere on the floor. With 0.9.0 or newer, the Firefly Jars and Moon Lamp can stand on furniture too. Without Floor Plan, lights go on the furniture spots of your home. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern.
 
 With [Multiplayer](https://www.nexusmods.com/survivallog/mods/173), a light the host puts up or recolors while you play together shows as an LED Light for friends until they join again. Nothing is lost in the host's save.
 
@@ -181,7 +181,7 @@ The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.55.0 or newer. Mood Lighting does not load without it. It has the color picker.
 - [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.1 or newer. Mood Lighting does not load without it. You put the lights up from its decoration screen.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does. What a light costs shows as item cards, so you pick items from a list and don't need item ids.
-- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.9.0 or newer. With it, you can put the lights anywhere, and hang the Star Lantern from the ceiling.
+- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. With it, you can put the lights anywhere, and hang the Star Lantern from the ceiling.
 
 ## Install
 
