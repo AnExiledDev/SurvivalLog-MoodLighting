@@ -1,3 +1,4 @@
+using System;
 using System.Linq;
 using BepInEx;
 using BepInEx.Configuration;
@@ -50,7 +51,16 @@ public sealed class Plugin : BasePlugin
         });
 
         // Floor Plan reads Home Decor's list once, right after every mod has loaded, so the lights go on it now.
-        Decorations.Put(CurrentSettings.Current, hasColors: false, message => Log.LogWarning(message));
+        // A clash with another mod's piece throws here. The hooks below still have to load, or placed lights lose their colors
+        // at the next save.
+        try
+        {
+            Decorations.Put(CurrentSettings.Current, hasColors: false, message => Log.LogWarning(message));
+        }
+        catch (Exception ex)
+        {
+            Log.LogError($"the lights could not go on Home Decor's Decorate screen: {ex}");
+        }
 
         var tables = new PieceTables(message => Log.LogInfo(message));
         var hooks = new PatchKit(new Harmony(Guid), Warn);
