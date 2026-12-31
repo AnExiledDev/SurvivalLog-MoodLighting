@@ -135,11 +135,4 @@ public static class SaveTwin
 
         return changed;
     }
-
-    /// <summary>
-    /// The pieces a save may turn back into: all but <paramref name="skipped"/>, the ones whose rows could not be added.
-    /// Those stay the stock pieces they were saved as, because the game cannot create a furniture it has no row for.
-    /// </summary>
-    public static IReadOnlyList<PieceKind> Loadable(IReadOnlyList<PieceKind> kinds, IReadOnlyCollection<PieceKind> skipped) =>
-        skipped.Count == 0 ? kinds : kinds.Where(kind => !skipped.Contains(kind)).ToList();
 }

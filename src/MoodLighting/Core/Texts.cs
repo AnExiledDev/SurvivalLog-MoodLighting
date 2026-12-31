@@ -233,62 +233,30 @@ public static class Texts
     /// <summary>Why a list of item id:count pairs cannot be read. Each fills a slot in a line below.</summary>
     public static class ListProblems
     {
-        public static readonly Phrase Empty = new("it lists no materials", "清单里没有材料");
+        public static readonly Phrase Empty = new("it lists nothing", "清单里什么都没有");
 
         /// <summary>{0} is the pair as written.</summary>
         public static readonly Phrase NotAPair = new("'{0}' is not written as item id:count", "「{0}」没有写成「物品编号:数量」");
 
-        /// <summary>{0} is the pair as written, {1} the most of one material.</summary>
+        /// <summary>{0} is the pair as written, {1} the most of one item.</summary>
         public static readonly Phrase OutOfRange = new("'{0}' needs an item id above 0 and a count from 1 to {1}", "「{0}」的物品编号要大于 0，数量要在 1 到 {1} 之间");
 
-        /// <summary>{0} is the item id, {1} how many the list has in all, {2} the most of one material.</summary>
+        /// <summary>{0} is the item id, {1} how many the list has in all, {2} the most of one item.</summary>
         public static readonly Phrase TooManyOfOne = new("item {0} is listed {1} times, more than {2}", "物品 {0} 一共列了 {1} 个，超过了 {2} 个");
 
-        /// <summary>{0} is how many different materials the list has, {1} the most a recipe can show.</summary>
-        public static readonly Phrase TooManyKinds = new("it lists {0} different materials, more than the {1} a recipe can show", "清单里有 {0} 种材料，超过了配方能显示的 {1} 种");
+        /// <summary>{0} is how many different items the list has, {1} the most it can have.</summary>
+        public static readonly Phrase TooManyKinds = new("it lists {0} different items, and {1} is the most", "清单里有 {0} 种物品，最多只能有 {1} 种");
     }
 
-    /// <summary>Mod Manager's notes on a piece's Materials setting when the piece can't use the list.</summary>
-    public static class MaterialsNotes
+    /// <summary>Mod Manager's notes on a light's Cost setting when the light can't use the list.</summary>
+    public static class CostNotes
     {
-        public static readonly Phrase Empty = new("The list is empty, so the piece keeps its default materials.", "材料清单是空的，这件灯饰会改用默认材料。");
+        public static readonly Phrase Empty = new("The list is empty, so this light keeps its default cost.", "清单是空的，这件灯饰会改用默认花费。");
 
         /// <summary>{0} is why, from <see cref="ListProblems"/>.</summary>
-        public static readonly Phrase Unreadable = new("The list cannot be read ({0}), so the piece keeps its default materials.", "这份清单无法读取（{0}），这件灯饰会改用默认材料。");
+        public static readonly Phrase Unreadable = new("The list cannot be read ({0}), so this light keeps its default cost.", "这份清单无法读取（{0}），这件灯饰会改用默认花费。");
 
         /// <summary>{0} is the item id.</summary>
-        public static readonly Phrase NoSuchItem = new("The game has no item {0}, so the piece keeps its default materials.", "游戏里没有物品 {0}，这件灯饰会改用默认材料。");
-
-        /// <summary>{0} is what the other recipe makes.</summary>
-        public static readonly Phrase RecipeUses = new(
-            "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-            "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。");
-
-        public static readonly Phrase SomeRecipeUses = new(
-            "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-            "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。");
-
-        /// <summary>{0} is the other piece.</summary>
-        public static readonly Phrase OtherDefault = new(
-            "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-            "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。");
-
-        /// <summary>{0} is the other piece.</summary>
-        public static readonly Phrase OtherUses = new(
-            "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-            "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。");
-    }
-
-    /// <summary>Mod Manager's notes on a piece's Returns setting.</summary>
-    public static class ReturnsNotes
-    {
-        /// <summary>{0} is why, from <see cref="ListProblems"/>.</summary>
-        public static readonly Phrase Unreadable = new("The list cannot be read ({0}), so taking the piece down gives back its Return percent share.", "这份清单无法读取（{0}），拆除时改按「Return percent」返还。");
-
-        /// <summary>{0} is the item id.</summary>
-        public static readonly Phrase NoSuchItem = new("The game has no item {0}, so taking the piece down gives back its Return percent share.", "游戏里没有物品 {0}，拆除时改按「Return percent」返还。");
-
-        /// <summary>Under a blank Returns. {0} is the Return percent.</summary>
-        public static readonly Phrase Blank = new("Follows Return percent: {0}% of the materials.", "按「Return percent」返还材料的 {0}%。");
+        public static readonly Phrase NoSuchItem = new("The game has no item {0}, so this light keeps its default cost.", "游戏里没有物品 {0}，这件灯饰会改用默认花费。");
     }
 }

@@ -19,7 +19,7 @@ public class OffPiecesTests
     private static IEnumerable<int> OffIds => PieceRows.Off.SelectMany(IdsOf);
 
     /// <summary>Every plan the game gets.</summary>
-    private static IEnumerable<PiecePlan> GamePlans() => PieceRows.All.Select(kind => PieceRows.Plan(kind, MaterialList.Standard(kind.Defaults.Materials), kind.Defaults));
+    private static IEnumerable<PiecePlan> GamePlans() => PieceRows.All.Select(kind => PieceRows.Plan(kind));
 
     private static IEnumerable<int> Numbers(object value) => value switch
     {

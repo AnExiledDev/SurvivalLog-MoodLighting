@@ -1,3 +1,4 @@
 # Game versions each version of Mood Lighting is known to work on.
 # mod version = game versions, separated by commas
 0.1.0 = 1.3.26018
+0.2.0 = 1.3.26018

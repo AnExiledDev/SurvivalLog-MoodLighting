@@ -1,7 +1,9 @@
 using System;
+using System.Linq;
 using GameCore.HotUpdate;
 using GameCore.HotUpdate.Battle.Logic;
 using ExiledToolkit.Game;
+using HarmonyLib;
 using MoodLighting.Core;
 using Il2CppAgentSaves = Il2CppSystem.Collections.Generic.List<GameCore.HotUpdate.AgentSave>;
 
@@ -13,7 +15,9 @@ namespace MoodLighting.Adapters;
 /// saves before creating them; moving furniture between chapters clones a save without its name, so the clone gets the
 /// marker back. AgentManager.SaveGame keeps the chapter's list from the last load when no agent is alive at all, and
 /// that list holds the pieces as loaded, so they are turned back into LED Lights there. A piece in PieceRows.Off
-/// stays an LED Light, and loses its marker. Every target was checked in
+/// stays an LED Light, and loses its marker. Home Decor hooks the same methods for its decorations. The saves here run
+/// before its hooks, so a light already carries this mod's marker when Home Decor looks at it. The load runs after them,
+/// because Home Decor writes the lights' furniture rows in its own load hook. Every target was checked in
 /// GameAssembly.dll: no relative jump or call in its first 14 bytes.
 /// </summary>
 internal static class SavePatches
@@ -29,11 +33,11 @@ internal static class SavePatches
     {
         _hooks = hooks;
 
-        hooks.Patch(typeof(SavePatches), typeof(Furniture), "SaveGame", postfix: nameof(SaveAsStock), consequence: IfMissed);
-        hooks.Patch(typeof(SavePatches), typeof(BagFurniture), "SaveGame", postfix: nameof(SaveAsStock), consequence: IfMissed);
-        hooks.Patch(typeof(SavePatches), typeof(AgentManager), "DeduplicateAgentSavesForLoad", prefix: nameof(LoadAsOurs), consequence: IfMissed);
+        hooks.Patch(typeof(SavePatches), typeof(Furniture), "SaveGame", null, Priority.First, postfix: nameof(SaveAsStock), consequence: IfMissed);
+        hooks.Patch(typeof(SavePatches), typeof(BagFurniture), "SaveGame", null, Priority.First, postfix: nameof(SaveAsStock), consequence: IfMissed);
+        hooks.Patch(typeof(SavePatches), typeof(AgentManager), "DeduplicateAgentSavesForLoad", null, Priority.Last, prefix: nameof(LoadAsOurs), consequence: IfMissed);
         hooks.Patch(typeof(SavePatches), typeof(GameSaveManager), "CloneAgentSave", postfix: nameof(KeepMarkerOnClone), consequence: IfMissed);
-        hooks.Patch(typeof(SavePatches), typeof(AgentManager), "SaveGame", new[] { typeof(SaveChildData), typeof(int) }, postfix: nameof(ChapterAsStock), consequence: IfMissed);
+        hooks.Patch(typeof(SavePatches), typeof(AgentManager), "SaveGame", new[] { typeof(SaveChildData), typeof(int) }, Priority.First, postfix: nameof(ChapterAsStock), consequence: IfMissed);
     }
 
     private static void SaveAsStock(AgentSave __0)
@@ -79,7 +83,7 @@ internal static class SavePatches
         {
             if (__0 == null) return;
 
-            var kinds = SaveTwin.Loadable(PieceRows.All, PieceTables.Skipped);
+            var kinds = PieceRows.All.Where(HasRow).ToList();
 
             for (var i = 0; i < __0.Count; i++)
             {
@@ -97,6 +101,17 @@ internal static class SavePatches
         {
             _hooks?.Fail("loading an LED Light back as our piece", ex);
         }
+    }
+
+    /// <summary>
+    /// Whether Home Decor's row for this light is in the game's table. Without it the game cannot create the light, so it
+    /// stays the LED Light it was saved as.
+    /// </summary>
+    private static bool HasRow(PieceKind kind)
+    {
+        var furniture = GameSingleton.Existing<ConfigManager>()?._Config_Furniture_Dict;
+
+        return furniture != null && furniture.ContainsKey(kind.Ids.Furniture) && furniture[kind.Ids.Furniture]?.ResName == kind.ResName;
     }
 
     private static void KeepMarkerOnClone(AgentSave __0, AgentSave __result)

@@ -1,6 +1,6 @@
 # Mood Lighting
 
-Adds 30 decorative lights to Survival Log: string lights, LED lights, neon signs and lamps. You choose the colors, for the lights and for the cord or frame they hang on.
+Adds 30 decorative lights to Survival Log: string lights, LED lights, neon signs and lamps. You choose the colors, for the lights and for the cord or frame they hang on. You put them up from the decoration screen of [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor).
 
 ### String lights
 
@@ -93,56 +93,57 @@ Each light keeps its colors in your save. They stay with it when you pack it up 
 | Star Lantern | Cord, Fittings | Steady |
 | Star Wall Lantern | Cord, Fittings | Steady |
 
-## Where they go
+## How to put them up
 
-String lights, LED lights and signs go on a wall spot. The Firefly Jars and Moon Lamp go on a small spot. The Corner Light Bar, Birch Twig Tree, Floor Lava Lamp and Paper Floor Lamp go on a medium floor spot.
+1. Open Planning Mode and press **Decorate** in the bottom right corner.
+2. Open the **Lights** tab and pick a light.
+3. Press **Place**, then click a spot in your home.
 
-With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer you don't need spots. Wall lights go anywhere on a wall and lamps go anywhere on the floor. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern.
+They cost only scraps, and nothing has to be crafted first. To take a light back, click it while the screen is open. You get all of its materials back.
+
+With [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.9.0 or newer, wall lights go anywhere on a wall and lamps go anywhere on the floor. The Firefly Jars and Moon Lamp can stand on furniture. Without Floor Plan, lights go on the furniture spots of your home. The Star Lantern is made for the ceiling, and hangs there only with Floor Plan. Without it, use the Star Wall Lantern.
 
 With [Multiplayer](https://www.nexusmods.com/survivallog/mods/173), a light the host puts up or recolors while you play together shows as an LED Light for friends until they join again. Nothing is lost in the host's save.
 
-## Getting them
+## What they cost
 
-- **Craft them** at the workbench. Each recipe shows once you reach its Production level.
-- **Buy them** before the disaster, in the furniture shops that sell the Sofa. Each shop has one of each by default.
+| Light | Materials | Power |
+| --- | --- | --- |
+| Fairy Lights | 2 Broken Glass, 1 Scrap Metal | 1 |
+| Globe String Lights | 3 Broken Glass, 1 Scrap Metal | 1 |
+| Cafe Bulbs | 3 Broken Glass, 2 Scrap Metal | 1 |
+| Classic Holiday Lights | 2 Broken Glass, 2 Waste Plastic | 1 |
+| Paper Lantern String | 4 Scrap Paper, 1 Scrap Metal | 1 |
+| Icicle Lights | 3 Broken Glass, 1 Waste Plastic | 1 |
+| Curtain Lights | 3 Broken Glass, 2 Scrap Metal, 1 Wood Chips | 2 |
+| Net Lights | 3 Broken Glass, 3 Waste Plastic | 1 |
+| Star String Lights | 2 Broken Glass, 2 Waste Plastic, 1 Scrap Metal | 1 |
+| Chili Pepper Lights | 4 Waste Plastic, 1 Scrap Metal | 1 |
+| Photo Clip Lights | 3 Scrap Paper, 1 Scrap Metal | 1 |
+| Ivy Garland Lights | 2 Broken Glass, 3 Waste Plastic | 1 |
+| LED Strip | 3 Waste Plastic, 2 Scrap Metal | 1 |
+| Infinity Mirror | 5 Broken Glass, 2 Scrap Metal, 2 Wood Chips | 1 |
+| Hex Light Panels | 5 Waste Plastic, 3 Scrap Metal | 2 |
+| Halo Rings | 2 Waste Plastic, 4 Scrap Metal | 2 |
+| Rope Light Wave | 4 Waste Plastic, 2 Scrap Metal | 1 |
+| Corner Light Bar | 3 Waste Plastic, 4 Scrap Metal | 2 |
+| Neon Heart | 4 Broken Glass, 1 Scrap Metal, 2 Wood Chips | 1 |
+| Neon Moon and Cloud | 5 Broken Glass, 1 Scrap Metal, 2 Wood Chips | 1 |
+| Neon Lightning | 3 Broken Glass, 1 Scrap Metal, 2 Wood Chips | 1 |
+| Neon Cat | 5 Broken Glass, 2 Scrap Metal, 2 Wood Chips | 1 |
+| Neon Noodle Bowl | 6 Broken Glass, 2 Scrap Metal, 2 Wood Chips | 1 |
+| Marquee Arrow | 3 Broken Glass, 5 Scrap Metal | 2 |
+| Birch Twig Tree | 2 Broken Glass, 1 Scrap Metal, 5 Wood Chips | 2 |
+| Firefly Jars | 4 Broken Glass, 2 Wood Chips | 1 |
+| Moon Lamp | 4 Waste Plastic, 2 Wood Chips | 1 |
+| Floor Lava Lamp | 4 Broken Glass, 4 Scrap Metal | 2 |
+| Paper Floor Lamp | 5 Scrap Paper, 4 Wood Chips | 2 |
+| Star Lantern | 4 Broken Glass, 2 Scrap Metal | 1 |
+| Star Wall Lantern | 4 Broken Glass, 3 Scrap Metal | 1 |
 
-| Light | Production level | Materials | Shop price | Power |
-| --- | --- | --- | --- | --- |
-| Fairy Lights | 2 | 2 Electrical Wire, 1 Broken Glass | 15 | 1 |
-| Globe String Lights | 2 | 2 Electrical Wire, 3 Broken Glass | 20 | 1 |
-| Cafe Bulbs | 2 | 2 Electrical Wire, 3 Broken Glass, 1 Scrap Metal | 25 | 1 |
-| Classic Holiday Lights | 2 | 2 Electrical Wire, 2 Broken Glass, 1 Waste Plastic | 20 | 1 |
-| Paper Lantern String | 2 | 1 Electrical Wire, 4 Scrap Paper, 1 Broken Glass | 25 | 1 |
-| Icicle Lights | 2 | 2 Electrical Wire, 1 Plastic Sheet, 1 Broken Glass | 20 | 1 |
-| Curtain Lights | 3 | 4 Electrical Wire, 2 Broken Glass, 1 Wood Strip | 40 | 2 |
-| Net Lights | 3 | 4 Electrical Wire, 2 Broken Glass | 30 | 1 |
-| Star String Lights | 2 | 2 Electrical Wire, 1 Plastic Sheet, 2 Broken Glass | 20 | 1 |
-| Chili Pepper Lights | 2 | 2 Electrical Wire, 3 Waste Plastic | 20 | 1 |
-| Photo Clip Lights | 2 | 1 Electrical Wire, 2 Scrap Paper, 1 Wood Strip | 20 | 1 |
-| Ivy Garland Lights | 2 | 2 Electrical Wire, 2 Plastic Sheet, 1 Broken Glass | 25 | 1 |
-| LED Strip | 3 | 1 Electrical Wire, 1 Electronic Components, 2 Waste Plastic | 35 | 1 |
-| Infinity Mirror | 4 | 2 Electronic Components, 4 Broken Glass, 2 Wood Strip | 70 | 1 |
-| Hex Light Panels | 4 | 2 Electronic Components, 3 Plastic Sheet | 70 | 2 |
-| Halo Rings | 3 | 1 Electronic Components, 2 Iron Rod, 1 Plastic Sheet | 60 | 2 |
-| Rope Light Wave | 3 | 2 Electrical Wire, 2 Plastic Sheet | 35 | 1 |
-| Corner Light Bar | 3 | 2 Electronic Components, 1 Fine Sheet Metal, 1 Waste Plastic | 60 | 2 |
-| Neon Heart | 3 | 1 Electrical Wire, 3 Broken Glass, 1 Wooden Plank | 45 | 1 |
-| Neon Moon and Cloud | 3 | 1 Electrical Wire, 4 Broken Glass, 1 Wooden Plank | 45 | 1 |
-| Neon Lightning | 3 | 1 Electrical Wire, 2 Broken Glass, 1 Wooden Plank | 45 | 1 |
-| Neon Cat | 3 | 2 Electrical Wire, 4 Broken Glass, 1 Wooden Plank | 50 | 1 |
-| Neon Noodle Bowl | 3 | 2 Electrical Wire, 5 Broken Glass, 1 Wooden Plank | 50 | 1 |
-| Marquee Arrow | 4 | 2 Electrical Wire, 3 Broken Glass, 2 Fine Sheet Metal | 60 | 2 |
-| Birch Twig Tree | 3 | 3 Wood Strip, 1 Electrical Wire, 1 Broken Glass | 50 | 2 |
-| Firefly Jars | 2 | 1 Wood Strip, 1 Electrical Wire, 3 Broken Glass | 25 | 1 |
-| Moon Lamp | 3 | 1 Wood Strip, 1 Electronic Components, 2 Plastic Sheet | 45 | 1 |
-| Floor Lava Lamp | 4 | 1 Electronic Components, 3 Broken Glass, 2 Scrap Metal | 65 | 2 |
-| Paper Floor Lamp | 3 | 3 Wood Strip, 4 Scrap Paper, 1 Electrical Wire | 45 | 2 |
-| Star Lantern | 3 | 1 Electrical Wire, 3 Broken Glass, 1 Fine Sheet Metal | 45 | 1 |
-| Star Wall Lantern | 3 | 1 Electrical Wire, 3 Broken Glass, 1 Fine Sheet Metal, 1 Iron Rod | 50 | 1 |
+You can change all of these numbers. The lights need power, and they go dark when they're off or the power is out.
 
-You can change all of these numbers. Taking a light down gives back about half of its materials by default. The lights need power, and they go dark when they're off or the power is out.
-
-**Test buttons**: with Cheat Menu installed, its Mod tests tab gets two buttons. **Show pieces** lists the numbers each light is using. **Unlock the recipes now** unlocks all the recipes right away.
+**Test button**: with Cheat Menu installed, its Mod tests tab gets a **Show pieces** button. It lists the numbers each light is using.
 
 ## If the game runs slowly
 
@@ -164,7 +165,7 @@ The game saves each light as an LED Light, and the mod turns it back when the sa
 A package from this mod in a bag or in storage would be lost without the mod, so do this first:
 
 1. Turn on `UninstallPrep` (on the Mods screen, or in the config file while the game is closed).
-2. Load your save. Every package from the mod, wherever it is, becomes Electronic Components, and the shops stop selling the lights. `BepInEx\LogOutput.log` says what was changed.
+2. Load your save. Every package from the mod, wherever it is, becomes Electronic Components. `BepInEx\LogOutput.log` says what was changed.
 3. Save the game. Do steps 2 and 3 for each save you want to keep, then quit.
 
 Then delete `MoodLighting.dll` from the `BepInEx\plugins` folder. To remove its settings too, also delete `com.dev.survivallog.moodlighting.cfg` from `BepInEx\config`.
@@ -178,14 +179,16 @@ The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish
 - Survival Log 1.3.26018.
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.55.0 or newer. Mood Lighting does not load without it. It has the color picker.
-- Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does. Materials show as item cards, so you pick items from a list and don't need item ids.
-- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. With it, you can put the lights anywhere, and hang the Star Lantern from the ceiling.
+- [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.1 or newer. Mood Lighting does not load without it. You put the lights up from its decoration screen.
+- Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does. What a light costs shows as item cards, so you pick items from a list and don't need item ids.
+- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.9.0 or newer. With it, you can put the lights anywhere, and hang the Star Lantern from the ceiling.
 
 ## Install
 
 1. Install the [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12) (if no other mods were installed before, start the game once so BepInEx finishes setup, then quit).
 2. Install Exiled's Toolkit. Download `ExiledToolkit-x.y.z.zip` from [its latest release](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit/releases/latest) or from [Nexus Mods](https://www.nexusmods.com/survivallog/mods/61), and extract it into the game folder (the folder with `SurvivalLog.exe`).
-3. Download `MoodLighting-x.y.z.zip` from the [latest release](https://github.com/AnExiledDev/SurvivalLog-MoodLighting/releases/latest) and extract it into the game folder too. It puts `MoodLighting.dll` in `BepInEx/plugins`.
+3. Install Home Decor the same way. Download `HomeDecor-x.y.z.zip` from [its latest release](https://github.com/AnExiledDev/SurvivalLog-HomeDecor/releases/latest).
+4. Download `MoodLighting-x.y.z.zip` from the [latest release](https://github.com/AnExiledDev/SurvivalLog-MoodLighting/releases/latest) and extract it into the game folder too. It puts `MoodLighting.dll` in `BepInEx/plugins`.
 
 ## Configuration
 

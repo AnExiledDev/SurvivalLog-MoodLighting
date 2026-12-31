@@ -32,9 +32,9 @@ public sealed class TextsTests
     [Fact]
     public void AnUnreadableListSaysWhyInEachLanguage()
     {
-        var (_, problem) = MaterialList.Choose("20102", Pieces.Paper, _ => true, _ => null, Array.Empty<(PieceKind, IReadOnlyList<int>, bool)>());
+        var (_, problem) = MaterialList.Choose("20102", Pieces.Paper, _ => true);
 
-        Assert.Equal("The list cannot be read ('20102' is not written as item id:count), so the piece keeps its default materials.", problem!.Reason.En);
-        Assert.Equal("这份清单无法读取（「20102」没有写成「物品编号:数量」），这件灯饰会改用默认材料。", problem.Reason.Zh);
+        Assert.Equal("The list cannot be read ('20102' is not written as item id:count), so this light keeps its default cost.", problem!.Reason.En);
+        Assert.Equal("这份清单无法读取（「20102」没有写成「物品编号:数量」），这件灯饰会改用默认花费。", problem.Reason.Zh);
     }
 }

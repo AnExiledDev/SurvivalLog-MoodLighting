@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using GameCore.HotUpdate;
 using GameCore.HotUpdate.Battle.Logic;
 using MoodLighting.Core;
@@ -13,9 +14,9 @@ namespace MoodLighting.Adapters;
 /// While the Uninstall prep setting is on, turns everything of the mod's in the loaded run into what a game without
 /// the mod knows (see <see cref="Uninstall"/>): the piece packages in bags, storage and on the floor of the place the
 /// player is in, the same in every other place the save holds, in the
-/// neighbour's basket and waiting at the beacon, the shops' stock, and the pre-disaster purchase record.
-/// The stock setting is held at 0 meanwhile, so the shops stop listing the pieces. Nothing it changes is undone when
-/// the setting goes off again: the packages stay stock ones.
+/// neighbour's basket and waiting at the beacon, and the pre-disaster purchase record. Only saves from before the lights
+/// were decorations hold any of these. Nothing it changes is undone when the setting goes off again: the packages stay
+/// stock ones.
 /// It sweeps right before every save, in a prefix on BattleLogicWorld.SaveGame: every save of the run (a manual save,
 /// the day's autosave, quitting to the menu) goes through it before the live world is copied into the save. It also
 /// sweeps once when the setting is turned on and once after each load, so the player sees the change in game. The
@@ -88,7 +89,6 @@ internal static class UninstallPrep
     private static void Sweep(BattleLogicWorld world, SaveChildData? save)
     {
         var packages = Packages(world._ItemManager);
-        var shops = ShopStock.RemovePieces();
         var bought = Ledger(world._DataCollectionManager);
         var recipes = Recipes(world._ToolTableManager);
         var saved = save == null ? 0 : Saved(save, PieceRows.All) + OffPieces.BeaconQueue(save, PieceRows.All);
@@ -96,8 +96,8 @@ internal static class UninstallPrep
         // The save is given the live list of basket returns when it is written.
         saved += OffPieces.BasketReturns(world._NeighborBasketReturnManager?.pendingReturns, PieceRows.All);
 
-        if (packages + shops + bought + saved + recipes > 0)
-            Log($"Uninstall prep: {packages} piece packages here and {saved} saved elsewhere turned into stock ones, {shops} shop entries removed, {bought} purchase records moved to stock pieces, {recipes} piece recipes taken off the unlocked list. Save the game, then remove MoodLighting.dll.");
+        if (packages + bought + saved + recipes > 0)
+            Log($"Uninstall prep: {packages} piece packages here and {saved} saved elsewhere turned into stock ones, {bought} purchase records moved to stock pieces, {recipes} piece recipes taken off the unlocked list. Save the game, then remove MoodLighting.dll.");
     }
 
     /// <summary>Takes the pieces' recipes off the run's list of unlocked recipes, which a game without the mod does not know.</summary>
@@ -176,8 +176,7 @@ internal static class UninstallPrep
     }
 
     /// <summary>
-    /// The save's copy of every place: the packages held by each thing saved there and its shop stock, the shops'
-    /// stock record, the packages lying on the ground in the other game modes (DropItemManager.SaveGame keeps
+    /// The save's copy of every place: the packages held by each thing saved there, the packages lying on the ground in the other game modes (DropItemManager.SaveGame keeps
     /// those as they were), and the packages in the trunk, the door boxes and the drawer. The place loaded now is written over from the live game when it is saved, which the sweep above
     /// has already changed.
     /// </summary>
@@ -203,17 +202,34 @@ internal static class UninstallPrep
         // The vehicle trunk, the two door boxes and the workbench drawer.
         count += Items(save._VehicleTrunkItems_k__BackingField, kinds) + Items(save._DoorBoxItems_k__BackingField, kinds) + Items(save._DoorBoxItems2_k__BackingField, kinds) + Items(save._WorkbenchDrawerItems_k__BackingField, kinds);
 
+        return count;
+    }
+
+    /// <summary>Takes the pieces out of every shop's stock in the save, and returns how many entries went.</summary>
+    internal static int ShopEntries(SaveChildData save, IReadOnlyList<PieceKind> kinds)
+    {
+        var count = 0;
+
+        if (save._LeadingRole_k__BackingField is { } player) count += RemoveFrom(player._BuildShopStockDict_k__BackingField, kinds);
+
+        if (save._ChapterAgentMap_k__BackingField is { } chapters)
+            foreach (var chapter in chapters.Values)
+            {
+                if (chapter == null) continue;
+
+                foreach (var agent in chapter)
+                    if (agent != null) count += RemoveFrom(agent._BuildShopStockDict_k__BackingField, kinds);
+            }
+
         if (save._BuildShopStockSnapshot_k__BackingField is { } snapshots)
             foreach (var stock in snapshots.Values)
-                RemoveFrom(stock, kinds);
+                count += RemoveFrom(stock, kinds);
 
         return count;
     }
 
     private static int Agent(AgentSave agent, IReadOnlyList<PieceKind> kinds)
     {
-        RemoveFrom(agent._BuildShopStockDict_k__BackingField, kinds);
-
         return Items(agent._ItemList_k__BackingField, kinds) + Items(agent._ShredderTrayItems_k__BackingField, kinds) + Items(agent._CompressorTrayItems_k__BackingField, kinds);
     }
 
@@ -234,10 +250,6 @@ internal static class UninstallPrep
         return count;
     }
 
-    private static void RemoveFrom(Il2CppStock? stock, IReadOnlyList<PieceKind> kinds)
-    {
-        if (stock == null) return;
-
-        foreach (var kind in kinds) stock.Remove(kind.Ids.Furniture);
-    }
+    private static int RemoveFrom(Il2CppStock? stock, IReadOnlyList<PieceKind> kinds) =>
+        stock == null ? 0 : kinds.Count(kind => stock.Remove(kind.Ids.Furniture));
 }

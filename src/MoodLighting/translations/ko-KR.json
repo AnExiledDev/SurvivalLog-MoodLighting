@@ -11,9 +11,9 @@
       "text": "Mood Lighting"
     },
     "MoodLighting.about.Description": {
-      "en": "Adds 30 string lights, LED lights, neon signs and lamps to buy or craft. You pick the colors.",
-      "zh": "新增 30 种串灯、LED灯、霓虹灯和灯具，可以购买或制作，颜色自己选。",
-      "text": "줄조명, LED 조명, 네온사인, 램프 30종을 추가합니다. 구매하거나 제작할 수 있고, 색은 직접 고릅니다."
+      "en": "Adds 30 string lights, LED lights, neon signs and lamps to Home Decor's Decorate screen. You pick the colors.",
+      "zh": "新增 30 种串灯、LED灯、霓虹灯和灯具，在 Home Decor 的装饰界面摆放，颜色自己选。",
+      "text": "Home Decor의 꾸미기 화면에 줄조명, LED 조명, 네온사인, 램프 30종을 추가합니다. 색은 직접 고릅니다."
     },
     "MoodLighting.Texts.Package": {
       "en": "{0} Package",
@@ -476,9 +476,9 @@
       "text": "금속 부품"
     },
     "MoodLighting.Texts.ListProblems.Empty": {
-      "en": "it lists no materials",
-      "zh": "清单里没有材料",
-      "text": "목록에 재료가 없습니다"
+      "en": "it lists nothing",
+      "zh": "清单里什么都没有",
+      "text": "목록에 아무것도 없습니다"
     },
     "MoodLighting.Texts.ListProblems.NotAPair": {
       "en": "'{0}' is not written as item id:count",
@@ -496,64 +496,14 @@
       "text": "아이템 {0}이(가) {1}개 들어 있어 최대 {2}개를 넘습니다"
     },
     "MoodLighting.Texts.ListProblems.TooManyKinds": {
-      "en": "it lists {0} different materials, more than the {1} a recipe can show",
-      "zh": "清单里有 {0} 种材料，超过了配方能显示的 {1} 种",
-      "text": "재료 종류가 {0}가지라 레시피에 표시할 수 있는 {1}가지를 넘습니다"
-    },
-    "MoodLighting.Texts.MaterialsNotes.Empty": {
-      "en": "The list is empty, so the piece keeps its default materials.",
-      "zh": "材料清单是空的，这件灯饰会改用默认材料。",
-      "text": "목록이 비어 있습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.Unreadable": {
-      "en": "The list cannot be read ({0}), so the piece keeps its default materials.",
-      "zh": "这份清单无法读取（{0}），这件灯饰会改用默认材料。",
-      "text": "목록을 읽을 수 없습니다({0}). 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.NoSuchItem": {
-      "en": "The game has no item {0}, so the piece keeps its default materials.",
-      "zh": "游戏里没有物品 {0}，这件灯饰会改用默认材料。",
-      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.RecipeUses": {
-      "en": "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-      "zh": "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。",
-      "text": "게임의 {0} 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.SomeRecipeUses": {
-      "en": "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-      "zh": "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。",
-      "text": "게임에 이미 있는 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.OtherDefault": {
-      "en": "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-      "zh": "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。",
-      "text": "이것은 {0}의 기본 재료입니다. 자체 목록을 쓸 수 없을 때를 위해 남겨 둡니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.MaterialsNotes.OtherUses": {
-      "en": "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
-      "zh": "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这件灯饰会改用默认材料。",
-      "text": "{0}이(가) 이미 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
-    },
-    "MoodLighting.Texts.ReturnsNotes.Unreadable": {
-      "en": "The list cannot be read ({0}), so taking the piece down gives back its Return percent share.",
-      "zh": "这份清单无法读取（{0}），拆除时改按「Return percent」返还。",
-      "text": "목록을 읽을 수 없습니다({0}). 그래서 가구를 해체하면 Return percent 비율만큼 돌려줍니다."
-    },
-    "MoodLighting.Texts.ReturnsNotes.NoSuchItem": {
-      "en": "The game has no item {0}, so taking the piece down gives back its Return percent share.",
-      "zh": "游戏里没有物品 {0}，拆除时改按「Return percent」返还。",
-      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 가구를 해체하면 Return percent 비율만큼 돌려줍니다."
-    },
-    "MoodLighting.Texts.ReturnsNotes.Blank": {
-      "en": "Follows Return percent: {0}% of the materials.",
-      "zh": "按「Return percent」返还材料的 {0}%。",
-      "text": "Return percent를 따름: 재료의 {0}%."
+      "en": "it lists {0} different items, and {1} is the most",
+      "zh": "清单里有 {0} 种物品，最多只能有 {1} 种",
+      "text": "서로 다른 아이템이 {0}개인데, 최대 {1}개까지 쓸 수 있습니다"
     },
     "MoodLighting.config.Uninstall.UninstallPrep": {
-      "en": "Turn this on before you remove Mood Lighting, then load your save. Every package from this mod becomes Electronic Components, in your bags, in storage, on the floor and anywhere else in the save. The shops also stop selling this mod's lights. Lights you have placed or packed up are always saved as LED Lights, so they are already safe. Then save the game, quit, and remove MoodLighting.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
-      "zh": "移除氛围灯饰模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成电器元件。商店也不再出售本模组的灯饰。已摆放和已打包的灯饰本来就按 LED照明灯保存，不受影响。然后存档、退出游戏，再删除 MoodLighting.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
-      "text": "Mood Lighting을 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 패키지가 모두 전자 부품으로 바뀝니다. 상점도 이 모드의 조명을 팔지 않습니다. 설치했거나 다시 포장한 조명은 항상 LED 조명으로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 MoodLighting.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
+      "en": "Turn this on before you remove Mood Lighting, then load your save. Every package from this mod becomes Electronic Components, in your bags, in storage, on the floor and anywhere else in the save. Lights you have placed or packed up are always saved as LED Lights, so they are already safe. Then save the game, quit, and remove MoodLighting.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除氛围灯饰模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成电器元件。已摆放和已打包的灯饰本来就按 LED照明灯保存，不受影响。然后存档、退出游戏，再删除 MoodLighting.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Mood Lighting을 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 패키지가 모두 전자 부품으로 바뀝니다. 설치했거나 다시 포장한 조명은 항상 LED 조명으로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 MoodLighting.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
     },
     "MoodLighting.config.Lights.LightTheRoom": {
       "en": "Whether this mod's lights light up the room around them. Turned off, the bulbs still glow, but the walls and floor stay dark. Turn it off if a home with many lights runs slowly. The Colors window has the same switch for one light at a time.",
@@ -570,940 +520,330 @@
       "zh": "每件灯饰能照多远，单位是米。开很多灯时，照得近一些游戏更流畅。",
       "text": "조명 하나의 빛이 닿는 거리이며, 단위는 미터입니다. 조명을 많이 켤 때는 거리가 짧을수록 게임이 가벼워집니다."
     },
-    "MoodLighting.config.Dismantle.ReturnPercent": {
-      "en": "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.",
-      "zh": "拆除本模组的灯饰时返还多少材料，按配方的百分比计。50 约为一半，和普通家具一样。0 什么都不返还，100 全部返还。总数向下取整，但只要不是 0，至少返还一件。填了 Returns 清单的灯饰按清单返还。",
-      "text": "가구를 해체할 때 재료를 얼마나 돌려줄지 레시피에 대한 퍼센트로 정합니다. 50이면 게임의 다른 가구처럼 절반 정도입니다. 0이면 아무것도 돌려주지 않고, 100이면 전부 돌려줍니다. 합계는 내림하지만, 0이 아니면 항상 최소 1개는 돌려줍니다. Returns 목록을 채운 가구는 대신 그 목록대로 돌려줍니다."
-    },
     "MoodLighting.config.Fairy.PowerCost": {
       "en": "Power use of the Fairy Lights while turned on. The LED Light uses 2.",
       "zh": "小灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "꼬마전구 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Fairy.Materials": {
-      "en": "The materials to craft the Fairy Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作小灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "꼬마전구 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Fairy.Returns": {
-      "en": "What you get back when you take down the Fairy Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除小灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "꼬마전구 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Fairy.CraftLevel": {
-      "en": "The Production level you need to craft the Fairy Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作小灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "꼬마전구 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Fairy.ShopPrice": {
-      "en": "What the furniture shops ask for the Fairy Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖小灯串的价格。沙发在那里卖 20。",
-      "text": "꼬마전구 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Fairy.ShopStock": {
-      "en": "How many of the Fairy Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件小灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "꼬마전구 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Fairy.Cost": {
+      "en": "What it costs to put up the Fairy Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放小灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 꼬마전구 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Globe.PowerCost": {
       "en": "Power use of the Globe String Lights while turned on. The LED Light uses 2.",
       "zh": "圆球灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "둥근 전구 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Globe.Materials": {
-      "en": "The materials to craft the Globe String Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作圆球灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "둥근 전구 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Globe.Returns": {
-      "en": "What you get back when you take down the Globe String Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除圆球灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "둥근 전구 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Globe.CraftLevel": {
-      "en": "The Production level you need to craft the Globe String Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作圆球灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "둥근 전구 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Globe.ShopPrice": {
-      "en": "What the furniture shops ask for the Globe String Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖圆球灯串的价格。沙发在那里卖 20。",
-      "text": "둥근 전구 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Globe.ShopStock": {
-      "en": "How many of the Globe String Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件圆球灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "둥근 전구 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Globe.Cost": {
+      "en": "What it costs to put up the Globe String Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放圆球灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 둥근 전구 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Edison.PowerCost": {
       "en": "Power use of the Cafe Bulbs while turned on. The LED Light uses 2.",
       "zh": "咖啡馆灯泡开启时的耗电量。LED照明灯耗电 2。",
       "text": "카페 전구: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Edison.Materials": {
-      "en": "The materials to craft the Cafe Bulbs Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作咖啡馆灯泡包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "카페 전구 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Edison.Returns": {
-      "en": "What you get back when you take down the Cafe Bulbs, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除咖啡馆灯泡时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "카페 전구: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Edison.CraftLevel": {
-      "en": "The Production level you need to craft the Cafe Bulbs. The recipe shows at the workbench once you reach it.",
-      "zh": "制作咖啡馆灯泡需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "카페 전구: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Edison.ShopPrice": {
-      "en": "What the furniture shops ask for the Cafe Bulbs before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖咖啡馆灯泡的价格。沙发在那里卖 20。",
-      "text": "카페 전구: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Edison.ShopStock": {
-      "en": "How many of the Cafe Bulbs each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件咖啡馆灯泡出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "카페 전구: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Edison.Cost": {
+      "en": "What it costs to put up the Cafe Bulbs from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放咖啡馆灯泡要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 카페 전구을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Classic.PowerCost": {
       "en": "Power use of the Classic Holiday Lights while turned on. The LED Light uses 2.",
       "zh": "经典节日彩灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "클래식 명절 전구: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Classic.Materials": {
-      "en": "The materials to craft the Classic Holiday Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作经典节日彩灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "클래식 명절 전구 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Classic.Returns": {
-      "en": "What you get back when you take down the Classic Holiday Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除经典节日彩灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "클래식 명절 전구: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Classic.CraftLevel": {
-      "en": "The Production level you need to craft the Classic Holiday Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作经典节日彩灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "클래식 명절 전구: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Classic.ShopPrice": {
-      "en": "What the furniture shops ask for the Classic Holiday Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖经典节日彩灯的价格。沙发在那里卖 20。",
-      "text": "클래식 명절 전구: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Classic.ShopStock": {
-      "en": "How many of the Classic Holiday Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件经典节日彩灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "클래식 명절 전구: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Classic.Cost": {
+      "en": "What it costs to put up the Classic Holiday Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放经典节日彩灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 클래식 명절 전구을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Lanterns.PowerCost": {
       "en": "Power use of the Paper Lantern String while turned on. The LED Light uses 2.",
       "zh": "纸灯笼串开启时的耗电量。LED照明灯耗电 2。",
       "text": "종이 등 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Lanterns.Materials": {
-      "en": "The materials to craft the Paper Lantern String Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作纸灯笼串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "종이 등 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Lanterns.Returns": {
-      "en": "What you get back when you take down the Paper Lantern String, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除纸灯笼串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "종이 등 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Lanterns.CraftLevel": {
-      "en": "The Production level you need to craft the Paper Lantern String. The recipe shows at the workbench once you reach it.",
-      "zh": "制作纸灯笼串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "종이 등 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Lanterns.ShopPrice": {
-      "en": "What the furniture shops ask for the Paper Lantern String before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖纸灯笼串的价格。沙发在那里卖 20。",
-      "text": "종이 등 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Lanterns.ShopStock": {
-      "en": "How many of the Paper Lantern String each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件纸灯笼串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "종이 등 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Lanterns.Cost": {
+      "en": "What it costs to put up the Paper Lantern String from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放纸灯笼串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 종이 등 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Icicle.PowerCost": {
       "en": "Power use of the Icicle Lights while turned on. The LED Light uses 2.",
       "zh": "冰柱灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "고드름 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Icicle.Materials": {
-      "en": "The materials to craft the Icicle Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作冰柱灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "고드름 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Icicle.Returns": {
-      "en": "What you get back when you take down the Icicle Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除冰柱灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "고드름 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Icicle.CraftLevel": {
-      "en": "The Production level you need to craft the Icicle Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作冰柱灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "고드름 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Icicle.ShopPrice": {
-      "en": "What the furniture shops ask for the Icicle Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖冰柱灯的价格。沙发在那里卖 20。",
-      "text": "고드름 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Icicle.ShopStock": {
-      "en": "How many of the Icicle Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件冰柱灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "고드름 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Icicle.Cost": {
+      "en": "What it costs to put up the Icicle Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放冰柱灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 고드름 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Curtain.PowerCost": {
       "en": "Power use of the Curtain Lights while turned on. The LED Light uses 2.",
       "zh": "窗帘灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "커튼 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Curtain.Materials": {
-      "en": "The materials to craft the Curtain Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作窗帘灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "커튼 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Curtain.Returns": {
-      "en": "What you get back when you take down the Curtain Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除窗帘灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "커튼 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Curtain.CraftLevel": {
-      "en": "The Production level you need to craft the Curtain Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作窗帘灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "커튼 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Curtain.ShopPrice": {
-      "en": "What the furniture shops ask for the Curtain Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖窗帘灯的价格。沙发在那里卖 20。",
-      "text": "커튼 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Curtain.ShopStock": {
-      "en": "How many of the Curtain Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件窗帘灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "커튼 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Curtain.Cost": {
+      "en": "What it costs to put up the Curtain Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放窗帘灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 커튼 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Net.PowerCost": {
       "en": "Power use of the Net Lights while turned on. The LED Light uses 2.",
       "zh": "网灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "그물 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Net.Materials": {
-      "en": "The materials to craft the Net Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作网灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "그물 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Net.Returns": {
-      "en": "What you get back when you take down the Net Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除网灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "그물 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Net.CraftLevel": {
-      "en": "The Production level you need to craft the Net Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作网灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "그물 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Net.ShopPrice": {
-      "en": "What the furniture shops ask for the Net Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖网灯的价格。沙发在那里卖 20。",
-      "text": "그물 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Net.ShopStock": {
-      "en": "How many of the Net Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件网灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "그물 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Net.Cost": {
+      "en": "What it costs to put up the Net Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放网灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 그물 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Stars.PowerCost": {
       "en": "Power use of the Star String Lights while turned on. The LED Light uses 2.",
       "zh": "星星灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "별 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Stars.Materials": {
-      "en": "The materials to craft the Star String Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作星星灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "별 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Stars.Returns": {
-      "en": "What you get back when you take down the Star String Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除星星灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "별 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Stars.CraftLevel": {
-      "en": "The Production level you need to craft the Star String Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作星星灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "별 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Stars.ShopPrice": {
-      "en": "What the furniture shops ask for the Star String Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖星星灯串的价格。沙发在那里卖 20。",
-      "text": "별 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Stars.ShopStock": {
-      "en": "How many of the Star String Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件星星灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "별 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Stars.Cost": {
+      "en": "What it costs to put up the Star String Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放星星灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 별 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Chili.PowerCost": {
       "en": "Power use of the Chili Pepper Lights while turned on. The LED Light uses 2.",
       "zh": "辣椒灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "고추 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Chili.Materials": {
-      "en": "The materials to craft the Chili Pepper Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作辣椒灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "고추 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Chili.Returns": {
-      "en": "What you get back when you take down the Chili Pepper Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除辣椒灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "고추 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Chili.CraftLevel": {
-      "en": "The Production level you need to craft the Chili Pepper Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作辣椒灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "고추 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Chili.ShopPrice": {
-      "en": "What the furniture shops ask for the Chili Pepper Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖辣椒灯串的价格。沙发在那里卖 20。",
-      "text": "고추 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Chili.ShopStock": {
-      "en": "How many of the Chili Pepper Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件辣椒灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "고추 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Chili.Cost": {
+      "en": "What it costs to put up the Chili Pepper Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放辣椒灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 고추 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Photos.PowerCost": {
       "en": "Power use of the Photo Clip Lights while turned on. The LED Light uses 2.",
       "zh": "照片夹灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "사진 집게 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Photos.Materials": {
-      "en": "The materials to craft the Photo Clip Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作照片夹灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "사진 집게 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Photos.Returns": {
-      "en": "What you get back when you take down the Photo Clip Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除照片夹灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "사진 집게 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Photos.CraftLevel": {
-      "en": "The Production level you need to craft the Photo Clip Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作照片夹灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "사진 집게 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Photos.ShopPrice": {
-      "en": "What the furniture shops ask for the Photo Clip Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖照片夹灯串的价格。沙发在那里卖 20。",
-      "text": "사진 집게 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Photos.ShopStock": {
-      "en": "How many of the Photo Clip Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件照片夹灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "사진 집게 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Photos.Cost": {
+      "en": "What it costs to put up the Photo Clip Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放照片夹灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 사진 집게 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Ivy.PowerCost": {
       "en": "Power use of the Ivy Garland Lights while turned on. The LED Light uses 2.",
       "zh": "常春藤灯串开启时的耗电量。LED照明灯耗电 2。",
       "text": "담쟁이 줄조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Ivy.Materials": {
-      "en": "The materials to craft the Ivy Garland Lights Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作常春藤灯串包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "담쟁이 줄조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Ivy.Returns": {
-      "en": "What you get back when you take down the Ivy Garland Lights, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除常春藤灯串时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "담쟁이 줄조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Ivy.CraftLevel": {
-      "en": "The Production level you need to craft the Ivy Garland Lights. The recipe shows at the workbench once you reach it.",
-      "zh": "制作常春藤灯串需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "담쟁이 줄조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Ivy.ShopPrice": {
-      "en": "What the furniture shops ask for the Ivy Garland Lights before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖常春藤灯串的价格。沙发在那里卖 20。",
-      "text": "담쟁이 줄조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Ivy.ShopStock": {
-      "en": "How many of the Ivy Garland Lights each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件常春藤灯串出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "담쟁이 줄조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Ivy.Cost": {
+      "en": "What it costs to put up the Ivy Garland Lights from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放常春藤灯串要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 담쟁이 줄조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Strip.PowerCost": {
       "en": "Power use of the LED Strip while turned on. The LED Light uses 2.",
       "zh": "LED 灯带开启时的耗电量。LED照明灯耗电 2。",
       "text": "LED 스트립: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Strip.Materials": {
-      "en": "The materials to craft the LED Strip Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作LED 灯带包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "LED 스트립 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Strip.Returns": {
-      "en": "What you get back when you take down the LED Strip, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除LED 灯带时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "LED 스트립: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Strip.CraftLevel": {
-      "en": "The Production level you need to craft the LED Strip. The recipe shows at the workbench once you reach it.",
-      "zh": "制作LED 灯带需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "LED 스트립: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Strip.ShopPrice": {
-      "en": "What the furniture shops ask for the LED Strip before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖LED 灯带的价格。沙发在那里卖 20。",
-      "text": "LED 스트립: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Strip.ShopStock": {
-      "en": "How many of the LED Strip each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件LED 灯带出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "LED 스트립: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Strip.Cost": {
+      "en": "What it costs to put up the LED Strip from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放LED 灯带要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 LED 스트립을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Infinity.PowerCost": {
       "en": "Power use of the Infinity Mirror while turned on. The LED Light uses 2.",
       "zh": "无限镜开启时的耗电量。LED照明灯耗电 2。",
       "text": "무한 거울: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Infinity.Materials": {
-      "en": "The materials to craft the Infinity Mirror Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作无限镜包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "무한 거울 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Infinity.Returns": {
-      "en": "What you get back when you take down the Infinity Mirror, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除无限镜时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "무한 거울: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Infinity.CraftLevel": {
-      "en": "The Production level you need to craft the Infinity Mirror. The recipe shows at the workbench once you reach it.",
-      "zh": "制作无限镜需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "무한 거울: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Infinity.ShopPrice": {
-      "en": "What the furniture shops ask for the Infinity Mirror before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖无限镜的价格。沙发在那里卖 20。",
-      "text": "무한 거울: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Infinity.ShopStock": {
-      "en": "How many of the Infinity Mirror each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件无限镜出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "무한 거울: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Infinity.Cost": {
+      "en": "What it costs to put up the Infinity Mirror from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放无限镜要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 무한 거울을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Hex.PowerCost": {
       "en": "Power use of the Hex Light Panels while turned on. The LED Light uses 2.",
       "zh": "六边形灯板开启时的耗电量。LED照明灯耗电 2。",
       "text": "육각 조명 패널: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Hex.Materials": {
-      "en": "The materials to craft the Hex Light Panels Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作六边形灯板包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "육각 조명 패널 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Hex.Returns": {
-      "en": "What you get back when you take down the Hex Light Panels, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除六边形灯板时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "육각 조명 패널: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Hex.CraftLevel": {
-      "en": "The Production level you need to craft the Hex Light Panels. The recipe shows at the workbench once you reach it.",
-      "zh": "制作六边形灯板需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "육각 조명 패널: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Hex.ShopPrice": {
-      "en": "What the furniture shops ask for the Hex Light Panels before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖六边形灯板的价格。沙发在那里卖 20。",
-      "text": "육각 조명 패널: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Hex.ShopStock": {
-      "en": "How many of the Hex Light Panels each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件六边形灯板出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "육각 조명 패널: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Hex.Cost": {
+      "en": "What it costs to put up the Hex Light Panels from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放六边形灯板要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 육각 조명 패널을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Halo.PowerCost": {
       "en": "Power use of the Halo Rings while turned on. The LED Light uses 2.",
       "zh": "光环灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "고리 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Halo.Materials": {
-      "en": "The materials to craft the Halo Rings Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作光环灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "고리 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Halo.Returns": {
-      "en": "What you get back when you take down the Halo Rings, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除光环灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "고리 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Halo.CraftLevel": {
-      "en": "The Production level you need to craft the Halo Rings. The recipe shows at the workbench once you reach it.",
-      "zh": "制作光环灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "고리 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Halo.ShopPrice": {
-      "en": "What the furniture shops ask for the Halo Rings before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖光环灯的价格。沙发在那里卖 20。",
-      "text": "고리 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Halo.ShopStock": {
-      "en": "How many of the Halo Rings each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件光环灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "고리 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Halo.Cost": {
+      "en": "What it costs to put up the Halo Rings from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放光环灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 고리 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Rope.PowerCost": {
       "en": "Power use of the Rope Light Wave while turned on. The LED Light uses 2.",
       "zh": "波浪灯管开启时的耗电量。LED照明灯耗电 2。",
       "text": "물결 튜브 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Rope.Materials": {
-      "en": "The materials to craft the Rope Light Wave Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作波浪灯管包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "물결 튜브 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Rope.Returns": {
-      "en": "What you get back when you take down the Rope Light Wave, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除波浪灯管时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "물결 튜브 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Rope.CraftLevel": {
-      "en": "The Production level you need to craft the Rope Light Wave. The recipe shows at the workbench once you reach it.",
-      "zh": "制作波浪灯管需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "물결 튜브 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Rope.ShopPrice": {
-      "en": "What the furniture shops ask for the Rope Light Wave before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖波浪灯管的价格。沙发在那里卖 20。",
-      "text": "물결 튜브 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Rope.ShopStock": {
-      "en": "How many of the Rope Light Wave each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件波浪灯管出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "물결 튜브 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Rope.Cost": {
+      "en": "What it costs to put up the Rope Light Wave from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放波浪灯管要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 물결 튜브 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Bar.PowerCost": {
       "en": "Power use of the Corner Light Bar while turned on. The LED Light uses 2.",
       "zh": "落地灯条开启时的耗电量。LED照明灯耗电 2。",
       "text": "코너 스탠드 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Bar.Materials": {
-      "en": "The materials to craft the Corner Light Bar Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作落地灯条包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "코너 스탠드 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Bar.Returns": {
-      "en": "What you get back when you take down the Corner Light Bar, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除落地灯条时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "코너 스탠드 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Bar.CraftLevel": {
-      "en": "The Production level you need to craft the Corner Light Bar. The recipe shows at the workbench once you reach it.",
-      "zh": "制作落地灯条需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "코너 스탠드 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Bar.ShopPrice": {
-      "en": "What the furniture shops ask for the Corner Light Bar before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖落地灯条的价格。沙发在那里卖 20。",
-      "text": "코너 스탠드 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Bar.ShopStock": {
-      "en": "How many of the Corner Light Bar each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件落地灯条出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "코너 스탠드 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Bar.Cost": {
+      "en": "What it costs to put up the Corner Light Bar from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放落地灯条要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 코너 스탠드 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Heart.PowerCost": {
       "en": "Power use of the Neon Heart while turned on. The LED Light uses 2.",
       "zh": "霓虹爱心开启时的耗电量。LED照明灯耗电 2。",
       "text": "네온 하트: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Heart.Materials": {
-      "en": "The materials to craft the Neon Heart Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作霓虹爱心包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "네온 하트 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Heart.Returns": {
-      "en": "What you get back when you take down the Neon Heart, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除霓虹爱心时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "네온 하트: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Heart.CraftLevel": {
-      "en": "The Production level you need to craft the Neon Heart. The recipe shows at the workbench once you reach it.",
-      "zh": "制作霓虹爱心需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "네온 하트: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Heart.ShopPrice": {
-      "en": "What the furniture shops ask for the Neon Heart before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖霓虹爱心的价格。沙发在那里卖 20。",
-      "text": "네온 하트: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Heart.ShopStock": {
-      "en": "How many of the Neon Heart each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件霓虹爱心出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "네온 하트: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Heart.Cost": {
+      "en": "What it costs to put up the Neon Heart from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放霓虹爱心要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 네온 하트을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Moon.PowerCost": {
       "en": "Power use of the Neon Moon and Cloud while turned on. The LED Light uses 2.",
       "zh": "霓虹月亮和云开启时的耗电量。LED照明灯耗电 2。",
       "text": "네온 달과 구름: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Moon.Materials": {
-      "en": "The materials to craft the Neon Moon and Cloud Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作霓虹月亮和云包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "네온 달과 구름 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Moon.Returns": {
-      "en": "What you get back when you take down the Neon Moon and Cloud, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除霓虹月亮和云时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "네온 달과 구름: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Moon.CraftLevel": {
-      "en": "The Production level you need to craft the Neon Moon and Cloud. The recipe shows at the workbench once you reach it.",
-      "zh": "制作霓虹月亮和云需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "네온 달과 구름: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Moon.ShopPrice": {
-      "en": "What the furniture shops ask for the Neon Moon and Cloud before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖霓虹月亮和云的价格。沙发在那里卖 20。",
-      "text": "네온 달과 구름: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Moon.ShopStock": {
-      "en": "How many of the Neon Moon and Cloud each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件霓虹月亮和云出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "네온 달과 구름: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Moon.Cost": {
+      "en": "What it costs to put up the Neon Moon and Cloud from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放霓虹月亮和云要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 네온 달과 구름을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Bolt.PowerCost": {
       "en": "Power use of the Neon Lightning while turned on. The LED Light uses 2.",
       "zh": "霓虹闪电开启时的耗电量。LED照明灯耗电 2。",
       "text": "네온 번개: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Bolt.Materials": {
-      "en": "The materials to craft the Neon Lightning Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作霓虹闪电包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "네온 번개 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Bolt.Returns": {
-      "en": "What you get back when you take down the Neon Lightning, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除霓虹闪电时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "네온 번개: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Bolt.CraftLevel": {
-      "en": "The Production level you need to craft the Neon Lightning. The recipe shows at the workbench once you reach it.",
-      "zh": "制作霓虹闪电需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "네온 번개: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Bolt.ShopPrice": {
-      "en": "What the furniture shops ask for the Neon Lightning before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖霓虹闪电的价格。沙发在那里卖 20。",
-      "text": "네온 번개: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Bolt.ShopStock": {
-      "en": "How many of the Neon Lightning each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件霓虹闪电出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "네온 번개: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Bolt.Cost": {
+      "en": "What it costs to put up the Neon Lightning from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放霓虹闪电要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 네온 번개을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Cat.PowerCost": {
       "en": "Power use of the Neon Cat while turned on. The LED Light uses 2.",
       "zh": "霓虹猫咪开启时的耗电量。LED照明灯耗电 2。",
       "text": "네온 고양이: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Cat.Materials": {
-      "en": "The materials to craft the Neon Cat Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作霓虹猫咪包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "네온 고양이 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Cat.Returns": {
-      "en": "What you get back when you take down the Neon Cat, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除霓虹猫咪时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "네온 고양이: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Cat.CraftLevel": {
-      "en": "The Production level you need to craft the Neon Cat. The recipe shows at the workbench once you reach it.",
-      "zh": "制作霓虹猫咪需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "네온 고양이: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Cat.ShopPrice": {
-      "en": "What the furniture shops ask for the Neon Cat before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖霓虹猫咪的价格。沙发在那里卖 20。",
-      "text": "네온 고양이: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Cat.ShopStock": {
-      "en": "How many of the Neon Cat each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件霓虹猫咪出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "네온 고양이: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Cat.Cost": {
+      "en": "What it costs to put up the Neon Cat from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放霓虹猫咪要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 네온 고양이을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Ramen.PowerCost": {
       "en": "Power use of the Neon Noodle Bowl while turned on. The LED Light uses 2.",
       "zh": "霓虹面碗开启时的耗电量。LED照明灯耗电 2。",
       "text": "네온 국수 그릇: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Ramen.Materials": {
-      "en": "The materials to craft the Neon Noodle Bowl Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作霓虹面碗包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "네온 국수 그릇 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Ramen.Returns": {
-      "en": "What you get back when you take down the Neon Noodle Bowl, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除霓虹面碗时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "네온 국수 그릇: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Ramen.CraftLevel": {
-      "en": "The Production level you need to craft the Neon Noodle Bowl. The recipe shows at the workbench once you reach it.",
-      "zh": "制作霓虹面碗需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "네온 국수 그릇: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Ramen.ShopPrice": {
-      "en": "What the furniture shops ask for the Neon Noodle Bowl before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖霓虹面碗的价格。沙发在那里卖 20。",
-      "text": "네온 국수 그릇: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Ramen.ShopStock": {
-      "en": "How many of the Neon Noodle Bowl each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件霓虹面碗出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "네온 국수 그릇: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Ramen.Cost": {
+      "en": "What it costs to put up the Neon Noodle Bowl from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放霓虹面碗要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 네온 국수 그릇을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Arrow.PowerCost": {
       "en": "Power use of the Marquee Arrow while turned on. The LED Light uses 2.",
       "zh": "灯泡箭头招牌开启时的耗电量。LED照明灯耗电 2。",
       "text": "전구 화살표 간판: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Arrow.Materials": {
-      "en": "The materials to craft the Marquee Arrow Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作灯泡箭头招牌包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "전구 화살표 간판 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Arrow.Returns": {
-      "en": "What you get back when you take down the Marquee Arrow, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除灯泡箭头招牌时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "전구 화살표 간판: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Arrow.CraftLevel": {
-      "en": "The Production level you need to craft the Marquee Arrow. The recipe shows at the workbench once you reach it.",
-      "zh": "制作灯泡箭头招牌需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "전구 화살표 간판: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Arrow.ShopPrice": {
-      "en": "What the furniture shops ask for the Marquee Arrow before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖灯泡箭头招牌的价格。沙发在那里卖 20。",
-      "text": "전구 화살표 간판: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Arrow.ShopStock": {
-      "en": "How many of the Marquee Arrow each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件灯泡箭头招牌出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "전구 화살표 간판: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Arrow.Cost": {
+      "en": "What it costs to put up the Marquee Arrow from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放灯泡箭头招牌要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 전구 화살표 간판을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Birch.PowerCost": {
       "en": "Power use of the Birch Twig Tree while turned on. The LED Light uses 2.",
       "zh": "白桦树灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "자작나무 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Birch.Materials": {
-      "en": "The materials to craft the Birch Twig Tree Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作白桦树灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "자작나무 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Birch.Returns": {
-      "en": "What you get back when you take down the Birch Twig Tree, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除白桦树灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "자작나무 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Birch.CraftLevel": {
-      "en": "The Production level you need to craft the Birch Twig Tree. The recipe shows at the workbench once you reach it.",
-      "zh": "制作白桦树灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "자작나무 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Birch.ShopPrice": {
-      "en": "What the furniture shops ask for the Birch Twig Tree before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖白桦树灯的价格。沙发在那里卖 20。",
-      "text": "자작나무 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Birch.ShopStock": {
-      "en": "How many of the Birch Twig Tree each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件白桦树灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "자작나무 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Birch.Cost": {
+      "en": "What it costs to put up the Birch Twig Tree from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放白桦树灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 자작나무 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Jars.PowerCost": {
       "en": "Power use of the Firefly Jars while turned on. The LED Light uses 2.",
       "zh": "萤火虫罐开启时的耗电量。LED照明灯耗电 2。",
       "text": "반딧불이 유리병: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Jars.Materials": {
-      "en": "The materials to craft the Firefly Jars Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作萤火虫罐包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "반딧불이 유리병 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Jars.Returns": {
-      "en": "What you get back when you take down the Firefly Jars, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除萤火虫罐时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "반딧불이 유리병: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Jars.CraftLevel": {
-      "en": "The Production level you need to craft the Firefly Jars. The recipe shows at the workbench once you reach it.",
-      "zh": "制作萤火虫罐需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "반딧불이 유리병: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Jars.ShopPrice": {
-      "en": "What the furniture shops ask for the Firefly Jars before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖萤火虫罐的价格。沙发在那里卖 20。",
-      "text": "반딧불이 유리병: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Jars.ShopStock": {
-      "en": "How many of the Firefly Jars each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件萤火虫罐出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "반딧불이 유리병: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Jars.Cost": {
+      "en": "What it costs to put up the Firefly Jars from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放萤火虫罐要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 반딧불이 유리병을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.MoonLamp.PowerCost": {
       "en": "Power use of the Moon Lamp while turned on. The LED Light uses 2.",
       "zh": "月球灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "달 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.MoonLamp.Materials": {
-      "en": "The materials to craft the Moon Lamp Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作月球灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "달 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.MoonLamp.Returns": {
-      "en": "What you get back when you take down the Moon Lamp, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除月球灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "달 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.MoonLamp.CraftLevel": {
-      "en": "The Production level you need to craft the Moon Lamp. The recipe shows at the workbench once you reach it.",
-      "zh": "制作月球灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "달 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.MoonLamp.ShopPrice": {
-      "en": "What the furniture shops ask for the Moon Lamp before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖月球灯的价格。沙发在那里卖 20。",
-      "text": "달 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.MoonLamp.ShopStock": {
-      "en": "How many of the Moon Lamp each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件月球灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "달 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.MoonLamp.Cost": {
+      "en": "What it costs to put up the Moon Lamp from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放月球灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 달 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Lava.PowerCost": {
       "en": "Power use of the Floor Lava Lamp while turned on. The LED Light uses 2.",
       "zh": "落地熔岩灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "스탠드 라바 램프: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Lava.Materials": {
-      "en": "The materials to craft the Floor Lava Lamp Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作落地熔岩灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "스탠드 라바 램프 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Lava.Returns": {
-      "en": "What you get back when you take down the Floor Lava Lamp, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除落地熔岩灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "스탠드 라바 램프: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Lava.CraftLevel": {
-      "en": "The Production level you need to craft the Floor Lava Lamp. The recipe shows at the workbench once you reach it.",
-      "zh": "制作落地熔岩灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "스탠드 라바 램프: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Lava.ShopPrice": {
-      "en": "What the furniture shops ask for the Floor Lava Lamp before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖落地熔岩灯的价格。沙发在那里卖 20。",
-      "text": "스탠드 라바 램프: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Lava.ShopStock": {
-      "en": "How many of the Floor Lava Lamp each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件落地熔岩灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "스탠드 라바 램프: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Lava.Cost": {
+      "en": "What it costs to put up the Floor Lava Lamp from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放落地熔岩灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 스탠드 라바 램프을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.Paper.PowerCost": {
       "en": "Power use of the Paper Floor Lamp while turned on. The LED Light uses 2.",
       "zh": "落地纸灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "종이 스탠드 조명: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.Paper.Materials": {
-      "en": "The materials to craft the Paper Floor Lamp Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作落地纸灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "종이 스탠드 조명 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Paper.Returns": {
-      "en": "What you get back when you take down the Paper Floor Lamp, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除落地纸灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "종이 스탠드 조명: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.Paper.CraftLevel": {
-      "en": "The Production level you need to craft the Paper Floor Lamp. The recipe shows at the workbench once you reach it.",
-      "zh": "制作落地纸灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "종이 스탠드 조명: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.Paper.ShopPrice": {
-      "en": "What the furniture shops ask for the Paper Floor Lamp before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖落地纸灯的价格。沙发在那里卖 20。",
-      "text": "종이 스탠드 조명: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.Paper.ShopStock": {
-      "en": "How many of the Paper Floor Lamp each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件落地纸灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "종이 스탠드 조명: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.Paper.Cost": {
+      "en": "What it costs to put up the Paper Floor Lamp from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放落地纸灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 종이 스탠드 조명을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.StarLantern.PowerCost": {
       "en": "Power use of the Star Lantern while turned on. The LED Light uses 2.",
       "zh": "星星吊灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "별 천장등: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.StarLantern.Materials": {
-      "en": "The materials to craft the Star Lantern Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作星星吊灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "별 천장등 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.StarLantern.Returns": {
-      "en": "What you get back when you take down the Star Lantern, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除星星吊灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "별 천장등: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
-    },
-    "MoodLighting.config.StarLantern.CraftLevel": {
-      "en": "The Production level you need to craft the Star Lantern. The recipe shows at the workbench once you reach it.",
-      "zh": "制作星星吊灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "별 천장등: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
-    },
-    "MoodLighting.config.StarLantern.ShopPrice": {
-      "en": "What the furniture shops ask for the Star Lantern before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖星星吊灯的价格。沙发在那里卖 20。",
-      "text": "별 천장등: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.StarLantern.ShopStock": {
-      "en": "How many of the Star Lantern each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件星星吊灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "별 천장등: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.config.StarLantern.Cost": {
+      "en": "What it costs to put up the Star Lantern from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放星星吊灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 별 천장등을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
     "MoodLighting.config.StarHook.PowerCost": {
       "en": "Power use of the Star Wall Lantern while turned on. The LED Light uses 2.",
       "zh": "星星壁灯开启时的耗电量。LED照明灯耗电 2。",
       "text": "별 벽등: 켜져 있는 동안 쓰는 전력입니다. LED 조명은 2를 씁니다."
     },
-    "MoodLighting.config.StarHook.Materials": {
-      "en": "The materials to craft the Star Wall Lantern Package, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-      "zh": "制作星星壁灯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
-      "text": "별 벽등 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    "MoodLighting.config.StarHook.Cost": {
+      "en": "What it costs to put up the Star Wall Lantern from the Decorate screen, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the light goes back to its default cost, and LogOutput.log says why.",
+      "zh": "在装饰界面摆放星星壁灯要花什么，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改用默认花费，原因写在 LogOutput.log 里。",
+      "text": "꾸미기 화면에서 별 벽등을(를) 놓는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 기본 비용으로 돌아가고, 이유는 LogOutput.log에 나옵니다."
     },
-    "MoodLighting.config.StarHook.Returns": {
-      "en": "What you get back when you take down the Star Wall Lantern, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
-      "zh": "拆除星星壁灯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
-      "text": "별 벽등: 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    "MoodLighting.Texts.CostNotes.Empty": {
+      "en": "The list is empty, so this light keeps its default cost.",
+      "zh": "清单是空的，这件灯饰会改用默认花费。",
+      "text": "목록이 비어 있어서 이 조명은 기본 비용을 그대로 씁니다."
     },
-    "MoodLighting.config.StarHook.CraftLevel": {
-      "en": "The Production level you need to craft the Star Wall Lantern. The recipe shows at the workbench once you reach it.",
-      "zh": "制作星星壁灯需要的生产等级。达到后配方就会出现在工作台。",
-      "text": "별 벽등: 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    "MoodLighting.Texts.CostNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so this light keeps its default cost.",
+      "zh": "这份清单无法读取（{0}），这件灯饰会改用默认花费。",
+      "text": "목록을 읽을 수 없어서({0}) 이 조명은 기본 비용을 그대로 씁니다."
     },
-    "MoodLighting.config.StarHook.ShopPrice": {
-      "en": "What the furniture shops ask for the Star Wall Lantern before the disaster. The Sofa costs 20 there.",
-      "zh": "灾难前家具店卖星星壁灯的价格。沙发在那里卖 20。",
-      "text": "별 벽등: 재난 전 가구 상점에서 파는 가격입니다. 그곳의 소파는 20입니다."
-    },
-    "MoodLighting.config.StarHook.ShopStock": {
-      "en": "How many of the Star Wall Lantern each furniture shop has for sale before the disaster. These are the shops that sell the Sofa. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
-      "zh": "灾难前每家家具店有几件星星壁灯出售，也就是出售沙发的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
-      "text": "별 벽등: 재난 전 가구 상점마다 파는 수입니다. 소파를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    "MoodLighting.Texts.CostNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so this light keeps its default cost.",
+      "zh": "游戏里没有物品 {0}，这件灯饰会改用默认花费。",
+      "text": "게임에 아이템 {0}이(가) 없어서 이 조명은 기본 비용을 그대로 씁니다."
     }
   }
 }

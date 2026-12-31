@@ -16,13 +16,15 @@ namespace MoodLighting.Adapters;
 /// <see cref="UninstallPrep.Saved"/>), the neighbour basket returns, the furniture waiting to move in at the beacon,
 /// the unlocked recipes and the pre-disaster purchase record. Placed and packed pieces are handled in
 /// <see cref="SavePatches"/>.
+/// It also takes every light's recipe and shop stock out of a save from before the lights were decorations, since nothing
+/// makes or sells them now.
 /// It runs in a prefix on NeighborBasketReturnManager.LoadGame. BattleLogicWorld.Initialize calls it on every load,
 /// before the recipes, the purchase record and the items are read from the save, so the whole save can be changed
 /// there. The target was checked in GameAssembly.dll: no relative jump or call in its first 14 bytes.
 /// </summary>
 internal static class OffPieces
 {
-    private const string IfMissed = "a save may lose the packages of furniture the mod no longer adds";
+    private const string IfMissed = "an older save may keep recipes and shop stock of lights that are decorations now";
 
     private static PatchKit? _hooks;
 
@@ -39,15 +41,16 @@ internal static class OffPieces
     {
         try
         {
-            if (__0?._CurSave_k__BackingField is not { } save || PieceRows.Off.Count == 0) return;
+            if (__0?._CurSave_k__BackingField is not { } save) return;
 
             var packages = UninstallPrep.Saved(save, PieceRows.Off) + BasketReturns(save._BasketPendingReturns_k__BackingField, PieceRows.Off);
             var moving = BeaconQueue(save, PieceRows.Off);
             var recipes = Recipes(save);
+            var shops = UninstallPrep.ShopEntries(save, PieceRows.All);
             var bought = Ledger(save._PreDisasterFurniturePurchaseRecords_k__BackingField);
 
-            if (packages + moving + recipes + bought > 0)
-                Log($"Turned old furniture into stock pieces: {packages} packages, {moving} waiting at the beacon, {recipes} recipes taken off the unlocked list, {bought} purchase records moved.");
+            if (packages + moving + recipes + shops + bought > 0)
+                Log($"Cleaned up an older save: {recipes} recipes and {shops} shop entries of lights removed, {packages} packages, {moving} pieces waiting at the beacon and {bought} purchase records turned into stock ones.");
         }
         catch (Exception ex)
         {
@@ -104,7 +107,7 @@ internal static class OffPieces
 
         var count = 0;
 
-        foreach (var recipe in Uninstall.RecipesOf(PieceRows.Off))
+        foreach (var recipe in Uninstall.RecipesOf(PieceRows.All))
             while (unlocked.Remove(recipe)) count++;
 
         return count;

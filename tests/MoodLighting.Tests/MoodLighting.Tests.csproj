@@ -9,11 +9,17 @@
     <ToolkitDll Condition="'$(ToolkitDll)' == ''">D:\devnew\game-mods\SurvivalLog\mods\sl-exiled-toolkit\src\ExiledToolkit\bin\Release\ExiledToolkit.dll</ToolkitDll>
     <!-- Exiled's Toolkit's source folder, the one its built DLL sits two folders under (bin\Release). -->
     <ToolkitSrc>$([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName('$(ToolkitDll)'))))))</ToolkitSrc>
+    <HomeDecorDll Condition="'$(HomeDecorDll)' == ''">..\..\..\sl-home-decor\src\HomeDecor\bin\Release\HomeDecor.dll</HomeDecorDll>
+    <!-- Home Decor's source folder, found the same way. -->
+    <HomeDecorSrc>$([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName($([System.IO.Path]::GetDirectoryName('$(HomeDecorDll)'))))))</HomeDecorSrc>
   </PropertyGroup>
 
-  <!-- The pure core is compiled straight in, with the Toolkit's plain helpers it uses, so the tests need none of the game or BepInEx assemblies. -->
+  <!-- The pure core is compiled straight in, with the plain code of the Toolkit and Home Decor it uses, so the tests need none of the game or BepInEx assemblies. -->
   <ItemGroup>
     <Compile Include="..\..\src\MoodLighting\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+    <Compile Include="$(HomeDecorSrc)\Core\*.cs" Link="HomeDecor\%(Filename)%(Extension)" />
+    <Compile Include="$(ToolkitSrc)\Core\JsText.cs" Link="Toolkit\JsText.cs" />
+    <Compile Include="$(ToolkitSrc)\Core\PageWords.cs" Link="Toolkit\PageWords.cs" />
     <Compile Include="$(ToolkitSrc)\Core\Phrase.cs" Link="Toolkit\Phrase.cs" />
     <Compile Include="$(ToolkitSrc)\Core\TextsCheck.cs" Link="Toolkit\TextsCheck.cs" />
     <Compile Include="$(ToolkitSrc)\Core\LightLook.cs" Link="Toolkit\LightLook.cs" />

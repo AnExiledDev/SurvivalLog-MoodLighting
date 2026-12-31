@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0
+
+- The lights are now decorations in Home Decor. Open Planning Mode, press Decorate and look under Lights. They cost only scraps, and you get all of them back when you take a light down.
+- You no longer craft the lights or buy them in shops. Lights you already put up stay where they are, with their colors. They give back scraps when you take them down. Packages you already have still work.
+- Home Decor 0.5.1 or newer is now required.
+- Placing the lights anywhere now needs Floor Plan 0.9.0 or newer. With it, the Firefly Jars and Moon Lamp can stand on furniture.
+- Each light has a new Cost setting. It replaces Materials, Returns, CraftLevel, ShopPrice and ShopStock. ReturnPercent is gone too. If you changed any of those, set Cost instead.
+- Fixed the Spanish name of the Globe String Lights.
+
 ## 0.1.0
 
 - First version, made for Survival Log 1.3.26018. Needs Exiled's Toolkit 0.55.0 or newer.

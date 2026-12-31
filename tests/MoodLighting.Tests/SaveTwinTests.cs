@@ -107,7 +107,7 @@ public class SaveTwinTests
 
         SaveTwin.ToStock(ref save, Kinds, Looks);
 
-        Assert.False(SaveTwin.FromStock(ref save, SaveTwin.Loadable(Kinds, new[] { skipped }), Looks));
+        Assert.False(SaveTwin.FromStock(ref save, Kinds.Where(kind => kind != skipped).ToList(), Looks));
         Assert.Equal(64000, save.AgentConfigId);
     }
 
