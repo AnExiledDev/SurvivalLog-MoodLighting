@@ -19,7 +19,7 @@ namespace MoodLighting;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.moodlighting";
-    private const string Version = "0.2.0";
+    private const string Version = "0.2.1";
 
     /// <summary>Exiled's Toolkit: the Colors window, live settings and safe reads of the game.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";

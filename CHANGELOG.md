@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- Lights you have put up get their models while the loading screen is up, so the game no longer stops for a moment the first time it shows one.
+- Saving the game and moving light patterns do less work.
+
 ## 0.2.0
 
 - The lights are now decorations in Home Decor. Open Planning Mode, press Decorate and look under Lights. They cost only scraps, and you get all of them back when you take a light down.

@@ -134,6 +134,13 @@ public static class PieceRows
         return null;
     }
 
+    /// <summary>
+    /// Whether a furniture save with these ids is one of the pieces, placed or packed. A save checks this before it reads
+    /// anything else, since a home holds far more other furniture than lights.
+    /// </summary>
+    public static bool HasPiece(int agentConfigId, bool isBagFurniture, int bagFurnitureConfigId) =>
+        OfFurniture(agentConfigId) != null || (isBagFurniture && OfFurniture(bagFurnitureConfigId) != null);
+
     /// <summary>The ids of the parts in a look. They are saved, so they never change.</summary>
     private const string CordId = "cord";
     private const string BodyId = "body";

@@ -40,11 +40,12 @@ internal static class SavePatches
         hooks.Patch(typeof(SavePatches), typeof(AgentManager), "SaveGame", new[] { typeof(SaveChildData), typeof(int) }, Priority.First, postfix: nameof(ChapterAsStock), consequence: IfMissed);
     }
 
+    /// <summary>Every piece of furniture in the world comes through here on each save, so any other is skipped first.</summary>
     private static void SaveAsStock(AgentSave __0)
     {
         try
         {
-            if (__0 == null) return;
+            if (__0 == null || !PieceRows.HasPiece(__0.AgentConfigId, __0.IsBagFurniture, __0.BagFurnitureConfigId)) return;
 
             var fields = Read(__0);
 

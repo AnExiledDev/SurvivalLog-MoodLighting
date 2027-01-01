@@ -86,8 +86,11 @@ public static class Palette
         var level = 0f;
         var color = (R: 0f, G: 0f, B: 0f);
 
-        foreach (var glow in model.Glows)
+        // This runs many times a second for each moving piece. An index loop makes no garbage, and foreach over the list would.
+        for (var i = 0; i < model.Glows.Count; i++)
         {
+            var glow = model.Glows[i];
+
             // The dots of one bulb sit side by side, so its color is worked out once.
             if (glow.Bulb != last)
             {
@@ -118,7 +121,12 @@ public static class Palette
     {
         var most = 0f;
 
-        foreach (var glow in model.Glows) most = Math.Max(most, glow.Gain * model.Bulbs[glow.Bulb].Power * Shown(glow));
+        for (var i = 0; i < model.Glows.Count; i++)
+        {
+            var glow = model.Glows[i];
+
+            most = Math.Max(most, glow.Gain * model.Bulbs[glow.Bulb].Power * Shown(glow));
+        }
 
         return Math.Max(0.001f, most * MostLevel * look.Brightness / 100);
     }

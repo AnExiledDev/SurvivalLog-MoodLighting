@@ -189,4 +189,36 @@ public class SaveTwinTests
         Assert.True(SaveTwin.FromStock(ref save, Kinds, Looks));
         Assert.Equal((Pieces.Paper.Ids.Furniture, 0), (save.AgentConfigId, save.LookId));
     }
+
+    public static IEnumerable<object[]> AllPieces => PieceRows.All.Select(kind => new object[] { kind });
+
+    // The save skips everything this check says no to, so a piece it missed would be saved under an id the game
+    // without the mod can't load.
+    [Theory, MemberData(nameof(AllPieces))]
+    public void TheSaveCheckFindsEveryPiecePlacedOrPacked(PieceKind kind)
+    {
+        Assert.True(PieceRows.HasPiece(kind.Ids.Furniture, false, 0));
+        Assert.True(PieceRows.HasPiece(7, true, kind.Ids.Furniture));
+    }
+
+    [Fact]
+    public void TheSaveCheckSkipsOnlyWhatToStockLeavesAlone()
+    {
+        var others = new[]
+        {
+            new SaveTwin.Fields { AgentConfigId = 64000 },
+            new SaveTwin.Fields { AgentConfigId = 7, IsBagFurniture = true, BagFurnitureConfigId = 64000 },
+
+            // A packed id only counts while the thing is packed.
+            new SaveTwin.Fields { AgentConfigId = 7, IsBagFurniture = false, BagFurnitureConfigId = Pieces.Paper.Ids.Furniture },
+        };
+
+        foreach (var other in others)
+        {
+            var save = other;
+
+            Assert.False(PieceRows.HasPiece(save.AgentConfigId, save.IsBagFurniture, save.BagFurnitureConfigId));
+            Assert.False(SaveTwin.ToStock(ref save, Kinds, Looks));
+        }
+    }
 }

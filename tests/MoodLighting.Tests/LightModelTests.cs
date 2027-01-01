@@ -144,6 +144,25 @@ public class LightModelTests
         Assert.True(g > r && g > b && level > 0.5f);
     }
 
+    // A moving piece redraws its picture many times a second, so each redraw must leave nothing for the collector.
+    [Fact]
+    public void RedrawingAMovingPieceMakesNoGarbage()
+    {
+        var model = ModelOf(Pieces.Named("Classic"));
+        var look = Look(LightPattern.Chase, "#ff0000", "#0000ff");
+        var bytes = Palette.Blank(model);
+
+        Palette.Glow(model, look, 0.5f, bytes);
+        Palette.Peak(model, look);
+
+        var before = GC.GetAllocatedBytesForCurrentThread();
+
+        Palette.Glow(model, look, 1.5f, bytes);
+        Palette.Peak(model, look);
+
+        Assert.Equal(0, GC.GetAllocatedBytesForCurrentThread() - before);
+    }
+
     [Fact]
     public void AMovingPatternChangesThePictureAndASteadyOneDoesNot()
     {
